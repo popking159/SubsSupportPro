@@ -10,7 +10,7 @@ USERNAME="popking159"
 REPO="SubsSupportPro"
 
 # 1. SYSTEM DEPENDENCIES (Binary utilities installed exactly as written, e.g., unrar)
-SYS_DEPENDS="unrar ffmpeg"
+SYS_DEPENDS="ffmpeg"
 # =========================================================================
 
 # Terminal Colors
