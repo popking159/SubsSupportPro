@@ -1,0 +1,1568 @@
+# {} translations
+# Copyright (C) 2026 Lululla Team
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SubsSupportPro\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: giorbak\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+
+msgid "[Rate Limit / Quotas Detected]:\n"
+msgstr "[Εντοπίστηκε όριο ρυθμού / ποσοστώσεις]:\n"
+
+msgid "1: delay minus"
+msgstr "1: μείωση καθυστέρησης"
+
+msgid "1: delay minus (-1s)"
+msgstr "1: Μείωση καθυστέρησης (-1 δευτ.)"
+
+msgid "2: Open shift selector list"
+msgstr "2: Άνοιγμα λίστας επιλογής μετατόπισης"
+
+msgid "3: delay plus"
+msgstr "3: αύξηση καθυστέρησης"
+
+msgid "3: delay plus (+1s)"
+msgstr "3: Αύξηση καθυστέρησης (+1 δευτ.)"
+
+msgid "5: Apply saved delay"
+msgstr "5: Εφαρμογή αποθηκευμένης καθυστέρησης"
+
+msgid "6: Save current delay for this channel"
+msgstr "6: Αποθήκευση τρέχουσας καθυστέρησης για αυτό το κανάλι"
+
+msgid "7: Speak current subtitle line"
+msgstr "7: Εκφώνηση της τρέχουσας γραμμής υποτίτλων"
+
+msgid "Account: %s\n"
+msgstr "Λογαριασμός: %s\n"
+
+msgid "Adult Content:"
+msgstr "Περιεχόμενο ενηλίκων:"
+
+msgid "advance subtitles -1s"
+msgstr "Προπόρευση υποτίτλων -1 δευτ."
+
+msgid "All"
+msgstr "Όλοι"
+
+msgid "Always ask before overwriting existing subtitles"
+msgstr "Ερώτηση πριν την αντικατάσταση των υπαρχόντων υποτίτλων"
+
+msgid "API error"
+msgstr "Σφάλμα API"
+
+msgid "API error: %s"
+msgstr "Σφάλμα API: %s"
+
+msgid "API key is INVALID, EXPIRED, or REVOKED."
+msgstr "Το κλειδί API είναι ΜΗ ΕΓΚΥΡΟ, ΛΗΓΜΕΝΟ ή ΑΝΑΚΛΗΘΗΚΕ."
+
+msgid "API key is required"
+msgstr "Απαιτείται κλειδί API"
+
+msgid "Append language to filename"
+msgstr "Προσθήκη γλώσσας στο όνομα αρχείου"
+
+msgid "apply now"
+msgstr "Εφαρμογή τώρα"
+
+msgid "Apply now"
+msgstr "Εφαρμογή τώρα"
+
+msgid "apply Saved Delay"
+msgstr "Εφαρμογή αποθηκευμένης καθυστέρησης"
+
+msgid "Arabic"
+msgstr "Αραβικά"
+
+msgid "Arctic"
+msgstr "Arctic"
+
+msgid ""
+"Are you sure you want to restore settings from:\n"
+"%s\n"
+"\n"
+"Enigma2 will restart to apply changes."
+msgstr ""
+"Είστε βέβαιοι ότι θέλετε να επαναφέρετε τις ρυθμίσεις από το:\n"
+"%s;\n"
+"\n"
+"Το Enigma2 θα επανεκκινήσει για να εφαρμοστούν οι αλλαγές."
+
+msgid "Ask on remove action"
+msgstr "Ερώτηση σχετικά με την ενέργεια αφαίρεσης"
+
+msgid "Aurora"
+msgstr "Aurora"
+
+msgid "Auto detect"
+msgstr "Αυτόματος εντοπισμός"
+
+msgid "Auto sync to current event"
+msgstr "Αυτόματος συγχρονισμός με τον τρέχον συμβάν"
+
+msgid "Auto Text-to-Speech"
+msgstr "Αυτόματη μετατροπή κειμένου σε ομιλία"
+
+msgid "Background"
+msgstr "Φόντο"
+
+msgid "Background color"
+msgstr "Χρώμα φόντου"
+
+msgid "Background height"
+msgstr "Ύψος φόντου"
+
+msgid "Background transparency"
+msgstr "Διαφάνεια φόντου"
+
+msgid "Background type"
+msgstr "Τύπος φόντου"
+
+msgid "Background X-offset"
+msgstr "Οριζόντια μετατόπιση φόντου"
+
+msgid "Background Y-offset"
+msgstr "Κατακόρυφη μετατόπιση φόντου"
+
+msgid "Backup"
+msgstr "Αντίγραφο ασφαλείας"
+
+msgid "Backup failed:"
+msgstr "Η δημιουργία αντιγράφων ασφαλείας απέτυχε:"
+
+msgid "Backup failed!"
+msgstr "Η δημιουργία αντιγράφου ασφαλείας απέτυχε!"
+
+msgid "Backup file creation failed"
+msgstr "Η δημιουργία του αρχείου αντιγράφου ασφαλείας απέτυχε"
+
+msgid "Backup file is empty - no settings found"
+msgstr "Το αρχείο αντιγράφου ασφαλείας είναι κενό - δεν βρέθηκαν ρυθμίσεις"
+
+msgid "Backup file is empty or invalid!"
+msgstr "Το αρχείο αντιγράφου ασφαλείας είναι κενό ή μη έγκυρο!"
+
+msgid "Backup file no longer exists!"
+msgstr "Το αρχείο αντιγράφου ασφαλείας δεν υπάρχει πλέον!"
+
+msgid "Backup settings"
+msgstr "Αντίγραφο ασφαλείας ρυθμίσεων"
+
+msgid "Bengali"
+msgstr "Βεγγαλικά"
+
+msgid "black"
+msgstr "Μαύρο"
+
+msgid "blue"
+msgstr "Μπλε"
+
+msgid "BLUE: Change subtitles FPS"
+msgstr "BLUE: Αλλαγή FPS υποτίτλων"
+
+msgid "Blue: Reset Defaults"
+msgstr "Μπλε: Επαναφορά προεπιλογών"
+
+msgid "border"
+msgstr "Περίγραμμα"
+
+msgid "bottom"
+msgstr "Κάτω"
+
+msgid "brown"
+msgstr "Καφέ"
+
+msgid "cancel"
+msgstr "Ακύρωση"
+
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+msgid "Cannot apply delay - event info unavailable"
+msgstr "Δεν είναι δυνατή η εφαρμογή της καθυστέρησης - δεν υπάρχουν διαθέσιμες πληροφορίες συμβάντος"
+
+msgid "cannot decode"
+msgstr "Δεν είναι δυνατή η αποκωδικοποίηση"
+
+msgid "Cannot decode subtitles. Try another encoding group"
+msgstr "Δεν είναι δυνατή η αποκωδικοποίηση των υποτίτλων. Δοκιμάστε μια άλλη ομάδα κωδικοποίησης"
+
+msgid "Cannot determine year for image folder."
+msgstr "Δεν είναι δυνατό να καθοριστεί το έτος για τον φάκελο εικόνων."
+
+msgid "Cannot load subtitles. Invalid path"
+msgstr "Δεν είναι δυνατή η φόρτωση των υποτίτλων. Η διαδρομή δεν είναι έγκυρη"
+
+msgid "Cannot parse subtitles. Invalid subtitles format"
+msgstr "Δεν είναι δυνατή η ανάλυση των υποτίτλων. Η μορφή υποτίτλων δεν είναι έγκυρη"
+
+msgid "Cannot parse subtitles. Not supported subtitles format"
+msgstr "Δεν είναι δυνατή η ανάλυση των υποτίτλων. Δεν υποστηρίζεται η μορφή υποτίτλων"
+
+msgid "Cannot save delay - event information unavailable"
+msgstr "Αδυναμία αποθήκευσης καθυστέρησης - οι πληροφορίες συμβάντος δεν είναι διαθέσιμες"
+
+msgid "Cannot save download history, for details look in log"
+msgstr "Δεν είναι δυνατή η αποθήκευση του ιστορικού λήψεων, για λεπτομέρειες ανατρέξτε στο αρχείο καταγραφής"
+
+msgid "cannot sync to event, event is not available"
+msgstr "δεν είναι δυνατός ο συγχρονισμός με το συμβάν, το συμβάν δεν είναι διαθέσιμο"
+
+msgid "Cannot sync to event, event is not available"
+msgstr "Δεν είναι δυνατός ο συγχρονισμός με το συμβάν, το συμβάν δεν είναι διαθέσιμο"
+
+msgid "Cannot write to backup directory: %s"
+msgstr "Δεν είναι δυνατή η εγγραφή στον κατάλογο αντιγράφων ασφαλείας: %s"
+
+msgid "Change encoding"
+msgstr "Αλλαγή κωδικοποίησης"
+
+msgid "change external subtitles status"
+msgstr "Αλλαγή κατάστασης εξωτερικών υποτίτλων"
+
+msgid "Change SubsSupportPro settings"
+msgstr "Αλλαγή ρυθμίσεων SubsSupportPro"
+
+msgid "change subtitles fps"
+msgstr "Αλλαγή fps υποτίτλων"
+
+msgid ""
+"Channel Sync Applied!\n"
+"Correction: %.1f s"
+msgstr ""
+"Ο συγχρονισμός καναλιού εφαρμόστηκε!\n"
+"Διόρθωση: %.1f s"
+
+msgid ""
+"Channel Sync Saved!\n"
+"Correction: %.1f s"
+msgstr ""
+"Ο συγχρονισμός καναλιού αποθηκεύτηκε!\n"
+"Διόρθωση: %.1f s"
+
+msgid "Check search parameters before subtitles search"
+msgstr "Έλεγχος παραμέτρων αναζήτησης πριν την αναζήτηση υποτίτλων"
+
+msgid "Checking for update..."
+msgstr "Έλεγχος για ενημέρωση..."
+
+msgid "Chinese"
+msgstr "Κινεζικά"
+
+msgid "Choose from downloaded subtitles"
+msgstr "Επιλογή από ληφθέντες υπότιτλους"
+
+msgid "Choose from embedded subtitles"
+msgstr "Επιλογή από ενσωματωμένους υπότιτλους"
+
+msgid "Choose from web subtitles"
+msgstr "Επιλογή από υπότιτλους στο διαδίκτυο"
+
+msgid "Choose subtitles"
+msgstr "Επιλογή υποτίτλων"
+
+msgid "Choose Subtitles"
+msgstr "Επιλογή υποτίτλων"
+
+msgid "Close"
+msgstr "Κλείσιμο"
+
+msgid "close plugin"
+msgstr "Κλείσιμο πρόσθετου"
+
+msgid "Color"
+msgstr "Χρώμα"
+
+msgid "Controls:"
+msgstr "Κουμπιά χειρισμού:"
+
+msgid "Could not determine search title."
+msgstr "Δεν ήταν δυνατό να καθοριστεί ο τίτλος αναζήτησης."
+
+msgid "Could not retrieve details for this movie."
+msgstr "Δεν ήταν δυνατή η ανάκτηση λεπτομερειών για αυτήν την ταινία."
+
+msgid "Credentials backed up to:"
+msgstr "Τα διαπιστευτήρια αποθηκεύτηκαν στο αντίγραφο ασφαλείας:"
+
+msgid "Current folder"
+msgstr "Τρέχων φάκελος"
+
+msgid "Currently choosed subtitles"
+msgstr "Επιλεγμένοι υπότιτλοι"
+
+msgid "Czech"
+msgstr "Τσεχικά"
+
+msgid "Danish"
+msgstr "Δανικά"
+
+msgid "dark grey"
+msgstr "Σκούρο γκρι"
+
+msgid "decrease subtitles delay"
+msgstr "Μείωση καθυστέρηση υποτίτλων"
+
+msgid "Default"
+msgstr "Προεπιλογή"
+
+msgid "delay subtitles +1s"
+msgstr "Καθυστέρηση υποτίτλων +1 δευτ."
+
+msgid "Details"
+msgstr "Λεπτομέρειες"
+
+msgid "disabled"
+msgstr "Ανενεργό"
+
+msgid "displays this menu"
+msgstr "Εμφανίζει αυτό το μενού"
+
+msgid "Do you want to proceed?"
+msgstr "Θέλετε να προχωρήσετε;"
+
+msgid "Do you want to show this message again?"
+msgstr "Θέλετε να εμφανιστεί ξανά αυτό το μήνυμα;"
+
+msgid "Download (more...)"
+msgstr "Λήψη (περισσότερα...)"
+
+msgid "Download (next to video)"
+msgstr "Λήψη (μαζί με το βίντεο)"
+
+msgid "Download (user defined)"
+msgstr "Λήψη (καθορισμένο από τον χρήστη)"
+
+msgid "Download and Load (more...)"
+msgstr "Λήψη και φόρτωση (περισσότερα...)"
+
+msgid "Download and Load (next to video)"
+msgstr "Λήψη και φόρτωση (μαζί με το βίντεο)"
+
+msgid "Download and Load (user defined)"
+msgstr "Λήψη και φόρτωση (καθορισμένο από τον χρήστη)"
+
+msgid "Download date"
+msgstr "Ημερομηνία λήψης"
+
+msgid "download error ocurred, for details see /tmp/subssearch.log"
+msgstr "Συνέβη σφάλμα λήψης, για λεπτομέρειες δείτε /tmp/subssearch.log"
+
+msgid "Download Images"
+msgstr "Λήψη εικόνων"
+
+msgid "Download options"
+msgstr "Επιλογές λήψης"
+
+msgid "Download subtitles for your videos"
+msgstr "Λήψη υποτίτλων για τα βίντεό σας"
+
+msgid "Downloaded Subtitles"
+msgstr "Ληφθέντες υπότιτλοι"
+
+msgid "Downloaded Subtitles - Settings"
+msgstr "Ληφθέντες υπότιτλοι - Ρυθμίσεις"
+
+msgid "Downloading images in background..."
+msgstr "Λήψη εικόνων στο παρασκήνιο..."
+
+msgid "downloading subtitles..."
+msgstr "Γίνεται λήψη υποτίτλων..."
+
+msgid "Downloading update..."
+msgstr "Λήψη ενημέρωσης..."
+
+msgid "Downloads left:"
+msgstr "Απομένουν λήψεις:"
+
+msgid "Downloads left: %s"
+msgstr "Υπόλοιπο λήψεων: %s"
+
+msgid "Downloads Left: %s / %s (today)\n"
+msgstr "Υπόλοιπο λήψεων: %s / %s (σήμερα)\n"
+
+msgid "Duration"
+msgstr "Διάρκεια"
+
+msgid "Dutch"
+msgstr "Ολλανδικά"
+
+msgid "DVB player settings"
+msgstr "Ρυθμίσεις αναπαραγωγής DVB"
+
+msgid "dynamic"
+msgstr "Δυναμικό"
+
+msgid "Edit download path"
+msgstr "Επεξεργασία διαδρομής λήψης"
+
+msgid "Edit Filename"
+msgstr "Επεξεργασία ονόματος αρχείου"
+
+msgid "Embedded Subtitles"
+msgstr "Ενσωματωμένοι υπότιτλοι"
+
+msgid "Embedded subtitles settings"
+msgstr "Ρυθμίσεις ενσωματωμένων υποτίτλων"
+
+msgid "Ember"
+msgstr "Ember"
+
+msgid "Enable title suggestions"
+msgstr "Ενεργοποίηση προτάσεων τίτλων"
+
+msgid "enabled"
+msgstr "Ενεργό"
+
+msgid "Encoding"
+msgstr "Κωδικοποίηση"
+
+msgid "Encoding:"
+msgstr "Κωδικοποίηση:"
+
+msgid "English"
+msgstr "Αγγλικά"
+
+msgid "Entries count:"
+msgstr "Αριθμός καταχωρήσεων:"
+
+msgid "Episode"
+msgstr "Επεισόδιο"
+
+msgid "error"
+msgstr "Σφάλμα"
+
+msgid "Error loading details: %s"
+msgstr "Σφάλμα κατά τη φόρτωση λεπτομερειών: %s"
+
+msgid "Error reading log:"
+msgstr "Σφάλμα ανάγνωσης αρχείου καταγραφής:"
+
+msgid "Error retrieving details: %s"
+msgstr "Σφάλμα κατά την ανάκτηση λεπτομερειών: %s"
+
+msgid "Error searching TMDB: %s"
+msgstr "Σφάλμα κατά την αναζήτηση στο TMDB: %s"
+
+msgid "Error: %s"
+msgstr "Σφάλμα: %s"
+
+msgid "Event Duration"
+msgstr "Διάρκεια συμβάντος"
+
+msgid "Event Name"
+msgstr "Όνομα συμβάντος"
+
+msgid "Event Time"
+msgstr "Χρόνος συμβάντος"
+
+msgid "exit"
+msgstr "Έξοδος"
+
+msgid "exit (confirm)"
+msgstr "Έξοδος (επιβεβαίωση)"
+
+msgid "Exit SubsSupportPro DVB player?"
+msgstr "Να γίνει έξοδος από το SubsSupportPro DVB player;"
+
+msgid "EXIT: Exit (confirm)"
+msgstr "EXIT: Έξοδος (επιβεβαίωση)"
+
+msgid "External settings not provided!"
+msgstr "Δεν παρέχονται εξωτερικές ρυθμίσεις!"
+
+msgid "External style"
+msgstr "Εξωτερικό στυλ"
+
+msgid "External subtitles settings"
+msgstr "Ρυθμίσεις εξωτερικών υποτίτλων"
+
+msgid "External Subtitles settings"
+msgstr "Ρυθμίσεις εξωτερικών υποτίτλων"
+
+msgid "Filename"
+msgstr "Όνομα αρχείου"
+
+msgid "Filename cannot be empty!"
+msgstr "Το όνομα αρχείου δεν μπορεί να είναι κενό!"
+
+msgid "Finnish"
+msgstr "Φινλανδικά"
+
+msgid "fixed"
+msgstr "Σταθερό"
+
+msgid "Font color (Bold)"
+msgstr "Χρώμα γραμματοσειράς (έντονη γραφή)"
+
+msgid "Font color (Italic)"
+msgstr "Χρώμα γραμματοσειράς (πλάγια γραφή)"
+
+msgid "Font color (Regular)"
+msgstr "Χρώμα γραμματοσειράς (κανονική)"
+
+msgid "Font size"
+msgstr "Μέγεθος γραμματοσειράς"
+
+msgid "Font transparency (Bold)"
+msgstr "Διαφάνεια γραμματοσειράς (έντονη γραφή)"
+
+msgid "Font transparency (Italic)"
+msgstr "Διαφάνεια γραμματοσειράς (πλάγια γραφή)"
+
+msgid "Font transparency (Regular)"
+msgstr "Διαφάνεια γραμματοσειράς (κανονική)"
+
+msgid "Font type (Bold)"
+msgstr "Τύπος γραμματοσειράς (έντονη γραφή)"
+
+msgid "Font type (Italic)"
+msgstr "Τύπος γραμματοσειράς (πλάγια γραφή)"
+
+msgid "Font type (Regular)"
+msgstr "Τύπος γραμματοσειράς (κανονική)"
+
+msgid "For more details please check search settings"
+msgstr "Για περισσότερες λεπτομέρειες, παρακαλώ ελέγξτε τις ρυθμίσεις αναζήτησης"
+
+msgid "French"
+msgstr "Γαλλικά"
+
+msgid "General settings"
+msgstr "Γενικές ρυθμίσεις"
+
+msgid "Genres:"
+msgstr "Είδη:"
+
+msgid "German"
+msgstr "Γερμανικά"
+
+msgid "gold"
+msgstr "Χρυσό"
+
+msgid "Graphite"
+msgstr "Graphite"
+
+msgid "Greek"
+msgstr "Ελληνικά"
+
+msgid "green"
+msgstr "Πράσινο"
+
+msgid "Green: Save"
+msgstr "Πράσινο: Αποθήκευση"
+
+msgid "grey"
+msgstr "Γκρι"
+
+msgid "Hide delay"
+msgstr "Απόκρυψη καθυστέρησης"
+
+msgid "Hindi"
+msgstr "Χίντι"
+
+msgid "History"
+msgstr "Ιστορικό"
+
+msgid "Hungarian"
+msgstr "Ουγγρικά"
+
+msgid "IMDb"
+msgstr "IMDb"
+
+msgid "increase subtitles delay"
+msgstr "Αύξηση καθυστέρησης υποτίτλων"
+
+msgid "INFO: %s"
+msgstr "INFO: %s"
+
+msgid "INFO: Show this help"
+msgstr "INFO: Εμφάνιση αυτής της βοήθειας"
+
+msgid "Installing update..."
+msgstr "Γίνεται εγκατάσταση της ενημέρωσης..."
+
+msgid "invalid credentials provided, correct them and try again"
+msgstr "Δεν παρέχονται έγκυρα διαπιστευτήρια, διορθώστε τα και προσπαθήστε ξανά"
+
+msgid "Invalid or expired API key"
+msgstr "Μη έγκυρο ή ληγμένο κλειδί API"
+
+msgid "Italian"
+msgstr "Ιταλικά"
+
+msgid "Japanese"
+msgstr "Ιαπωνικά"
+
+msgid "jump to next subtitle"
+msgstr "Μετάβαση στον επόμενο υπότιτλο"
+
+msgid "jump to previous subtitle"
+msgstr "Μετάβαση στον προηγούμενο υπότιτλο"
+
+msgid "Korean"
+msgstr "Κορεατικά"
+
+msgid "Language"
+msgstr "Γλώσσα"
+
+msgid "Language selection"
+msgstr "Επιλογή γλώσσας"
+
+msgid "LEFT: Previous subtitle"
+msgstr "LEFT: Προηγούμενος υπότιτλος"
+
+msgid "Level:"
+msgstr "Επίπεδο:"
+
+msgid "Level: %s"
+msgstr "Επίπεδο: %s"
+
+msgid "library"
+msgstr "Βιβλιοθήκη"
+
+msgid "Line by line"
+msgstr "Γραμμή προς γραμμή"
+
+msgid "List"
+msgstr "Λίστα"
+
+msgid "List + File"
+msgstr "Λίστα + Αρχείο"
+
+msgid "List of storage devices"
+msgstr "Λίστα συσκευών αποθήκευσης"
+
+msgid "Listen"
+msgstr "Ακρόαση"
+
+msgid "Load subtitles after download"
+msgstr "Φόρτωση υποτίτλων μετά τη λήψη"
+
+msgid "Load/Save download history directory"
+msgstr "Κατάλογος φόρτωσης/αποθήκευσης ιστορικού λήψεων"
+
+msgid "loading subtitles list"
+msgstr "Φόρτωση λίστας υποτίτλων"
+
+msgid "Log file not found"
+msgstr "Το αρχείο καταγραφής δεν βρέθηκε"
+
+msgid "Login successful!"
+msgstr "Η σύνδεση ήταν επιτυχής!"
+
+msgid ""
+"Login successful!\n"
+"(Details parsing failed: {})"
+msgstr ""
+"Η σύνδεση ολοκληρώθηκε με επιτυχία!\n"
+"(Η ανάλυση λεπτομερειών απέτυχε: {})"
+
+msgid "Logo"
+msgstr "Λογότ."
+
+msgid "magenta"
+msgstr "Ματζέντα"
+
+msgid "Manual search"
+msgstr "Χειροκίνητη αναζήτηση"
+
+msgid "Max history entries"
+msgstr "Μέγιστες καταχωρήσεις ιστορικού"
+
+msgid "MENU: %s"
+msgstr "MENU: %s"
+
+msgid "MENU: Show subtitle Style Settings"
+msgstr "MENU: Εμφάνιση ρυθμίσεων στυλ υποτίτλων"
+
+msgid "missing"
+msgstr "Λείπει"
+
+msgid "Movie"
+msgstr "Ταινία"
+
+msgid "Name"
+msgstr "Όνομα"
+
+msgid "Neon"
+msgstr "Neon"
+
+msgid ""
+"New version %s is available.\n"
+"\n"
+"%s\n"
+"\n"
+"Do you want to install now?"
+msgstr ""
+"Διαθέσιμη νέα έκδοση %s.\n"
+"\n"
+"%s\n"
+"\n"
+"Θέλετε να την εγκαταστήσετε τώρα;"
+
+msgid "NEXT (long): Manual +minutes jump"
+msgstr "NEXT (παρατεταμένο): Χειροκίνητο άλμα +λεπτά"
+
+msgid "Next source title"
+msgstr "Τίτλος επόμενης πηγής"
+
+msgid "Next to video"
+msgstr "Μαζί με το βίντεο"
+
+msgid "NEXT/FF (short): +1 minute"
+msgstr "NEXT/FF (σύντομο): +1 λεπτό"
+
+msgid "no"
+msgstr "Όχι"
+
+msgid "No"
+msgstr "Όχι"
+
+msgid "No backup file found"
+msgstr "Δεν βρέθηκε αρχείο αντιγράφου ασφαλείας"
+
+msgid "No backup file found at: %s"
+msgstr "Δεν βρέθηκε αρχείο αντιγράφου ασφαλείας στη θέση: %s"
+
+msgid "No compatible settings found in backup"
+msgstr "Δεν βρέθηκαν συμβατές ρυθμίσεις στο αντίγραφο ασφαλείας"
+
+msgid "no credentials provided, set them and try again"
+msgstr "Δεν παρέχονται διαπιστευτήρια, ορίστε τα και προσπαθήστε ξανά"
+
+msgid "No details available for this movie. Please view details first."
+msgstr "Δεν υπάρχουν διαθέσιμες λεπτομέρειες για αυτήν την ταινία. Παρακαλώ δείτε πρώτα τις λεπτομέρειες."
+
+msgid "No external subtitles are loaded"
+msgstr "Δεν έχουν φορτωθεί εξωτερικοί υπότιτλοι"
+
+msgid "No genres available"
+msgstr "Δεν υπάρχουν διαθέσιμα είδη"
+
+msgid "No results found for: %s"
+msgstr "Δεν βρέθηκαν αποτελέσματα για: %s"
+
+msgid "No saved sync found for this channel"
+msgstr "Δεν βρέθηκε αποθηκευμένος συγχρονισμός για αυτό το κανάλι"
+
+msgid "No SubsSeeker info found in log"
+msgstr "Δεν βρέθηκαν πληροφορίες SubsSeeker στο αρχείο καταγραφής"
+
+msgid "No subtitles found :("
+msgstr "Δεν βρέθηκαν υπότιτλοι :("
+
+msgid "No tagline available"
+msgstr "Δεν υπάρχει διαθέσιμο σλόγκαν"
+
+msgid "No URL available for this movie."
+msgstr "Δεν υπάρχει διαθέσιμο URL για αυτήν την ταινία."
+
+msgid "None"
+msgstr "Κανένα"
+
+msgid "nothing connected"
+msgstr "Δεν έχει συνδεθεί τίποτα"
+
+msgid "Off"
+msgstr "Ανενεργή"
+
+msgid "offset"
+msgstr "Μετατόπιση"
+
+msgid "ok"
+msgstr "Εντάξει"
+
+msgid "OK: Open folder  |  Green: Select current folder  |  CH+: First  |  CH-: Last"
+msgstr "OK: Άνοιγμα φακέλου  |  Πράσινο: Επιλογή τρέχοντος φακέλου  |  CH+: Πρώτος  |  CH-: Τελευταίος"
+
+msgid "OK: Select language  |  Red: Cancel"
+msgstr "OK: Επιλογή γλώσσας  |  Κόκκινο: Ακύρωση"
+
+msgid "OK: Show/Hide status panel"
+msgstr "OK: Εμφάνιση/απόκρυψη πίνακα κατάστασης"
+
+msgid "opaque"
+msgstr "Αδιαφανής"
+
+msgid "open shift selector list"
+msgstr "Άνοιγμα λίστας επιλογής μετατόπισης"
+
+msgid "open Subtitle Picker"
+msgstr "Άνοιγμα επιλογέα υποτίτλων"
+
+msgid "OpenSubtitles"
+msgstr "OpenSubtitles"
+
+msgid "OpenSubtitles API key for suggestions"
+msgstr "Κλειδί API OpenSubtitles για προτάσεις"
+
+msgid "OpenSubtitles.com requires username and password"
+msgstr "Το OpenSubtitles.com απαιτεί όνομα χρήστη και κωδικό πρόσβασης"
+
+msgid "orange"
+msgstr "Πορτοκαλί"
+
+msgid "original"
+msgstr "Αρχικό"
+
+msgid "Override Ratio for 23.976 (Standard is 1.0000)"
+msgstr "Συντελεστής παράκαμψης για 23.976 (Προεπιλογή: 1.0000)"
+
+msgid "Override Ratio for 24.000 (Standard is 1.0000)"
+msgstr "Συντελεστής παράκαμψης για 24.000 (Προεπιλογή: 1.0000)"
+
+msgid "Override Ratio for 25.000 (Standard is 1.0000)"
+msgstr "Συντελεστής παράκαμψης για 25.000 (Προεπιλογή: 1.0000)"
+
+msgid "Override Ratio for 29.970 (Standard is 1.0000)"
+msgstr "Συντελεστής παράκαμψης για 29.970 (Προεπιλογή: 1.0000)"
+
+msgid "Override Ratio for 30.000 (Standard is 1.0000)"
+msgstr "Συντελεστής παράκαμψης για 30.000 (Προεπιλογή: 1.0000)"
+
+msgid "Override Ratio for 50.000 (Standard is 1.0000)"
+msgstr "Συντελεστής παράκαμψης για 50.000 (Προεπιλογή: 1.0000)"
+
+msgid "Override Ratio for 59.940 (Standard is 1.0000)"
+msgstr "Συντελεστής παράκαμψης για 59.940 (Προεπιλογή: 1.0000)"
+
+msgid "Parent directory"
+msgstr "Γονικός φάκελος"
+
+msgid "Path"
+msgstr "Διαδρομή"
+
+msgid "pause subtitles playback"
+msgstr "Παύση αναπαραγωγής υποτίτλων"
+
+msgid "Pause video on opening subtitles menu"
+msgstr "Παύση βίντεο κατά το άνοιγμα του μενού υποτίτλων"
+
+msgid ""
+"Plan: %s\n"
+"\n"
+msgstr ""
+"Πλάνο: %s\n"
+"\n"
+
+msgid "play/pause subtitles playback"
+msgstr "Αναπαραγωγή/παύση αναπαραγωγής υποτίτλων"
+
+msgid "Player delay"
+msgstr "Καθυστέρηση προγράμματος αναπαραγωγής"
+
+msgid "Plugin up to date"
+msgstr "Το πρόσθετο είναι ενημερωμένο"
+
+msgid "Polish"
+msgstr "Πολωνικά"
+
+msgid "Portuguese"
+msgstr "Πορτογαλικά"
+
+msgid "Position"
+msgstr "Θέση"
+
+msgid "Preferred languages"
+msgstr "Προτιμώμενες γλώσσες"
+
+msgid "Preferred Movie provider"
+msgstr "Προτιμώμενος πάροχος ταινιών"
+
+msgid "Preferred subtitles language"
+msgstr "Προτιμώμενη γλώσσα υποτίτλων"
+
+msgid "Preferred TV show provider"
+msgstr "Προτιμώμενος πάροχος τηλεοπτικών σειρών"
+
+msgid "press green"
+msgstr "Πατήστε πράσινο"
+
+msgid "Press OK to Stop"
+msgstr "Πατήστε OK για διακοπή"
+
+msgid "press red"
+msgstr "Πατήστε κόκκινο"
+
+msgid "Press RED to open subtitle picker - Press OK to hide/unhide - Press MENU to open Subtitle display - Press INFO to open help screen"
+msgstr "Πατήστε RED για άνοιγμα επιλογέα υποτίτλων - OK για απόκρυψη/εμφάνιση - MENU για άνοιγμα ρυθμίσεων εμφάνισης υποτίτλων - INFO για άνοιγμα οθόνης βοήθειας"
+
+msgid "PREV (long): Manual -minutes jump"
+msgstr "PREV (παρατεταμένο): Χειροκίνητο άλμα -λεπτά"
+
+msgid "PREV/REWIND (short): -1 minute"
+msgstr "PREV/REWIND (σύντομο): -1 λεπτό"
+
+msgid "Provider"
+msgstr "Πάροχος"
+
+msgid "Provider name"
+msgstr "Όνομα παρόχου"
+
+msgid "PTS check delay"
+msgstr "Καθυστέρηση ελέγχου PTS"
+
+msgid "purple"
+msgstr "Μωβ"
+
+msgid "Rating:"
+msgstr "Βαθμολογία:"
+
+msgid "red"
+msgstr "Κόκκινο"
+
+msgid "Red: Cancel"
+msgstr "Κόκκινο: Ακύρωση"
+
+msgid "RED: Open Subtitle Picker"
+msgstr "RED: Άνοιγμα επιλογέα υποτίτλων"
+
+msgid "Refresh delay"
+msgstr "Ανανέωση καθυστέρησης"
+
+msgid "Release"
+msgstr "Όνομα κυκλοφορίας"
+
+msgid "Remove (file)"
+msgstr "Αφαίρεση (αρχείο)"
+
+msgid "Remove action"
+msgstr "Ενέργεια αφαίρεσης"
+
+msgid "Remove Entry (List)"
+msgstr "Αφαίρεση (Λίστα)"
+
+msgid "Remove Entry (List+File)"
+msgstr "Αφαίρεση (Λίστα+Αρχείο)"
+
+msgid "Reset"
+msgstr "Επαναφορά"
+
+msgid "Reset Defaults"
+msgstr "Επαναφορά προεπιλογών"
+
+msgid "reset subtitles delay/fps"
+msgstr "Επαναφορά καθυστέρησης/fps υποτίτλων"
+
+msgid "restarts current subtitle"
+msgstr "Επανεκκινεί τον τρέχοντα υπότιτλο"
+
+msgid "Restore"
+msgstr "Επαναφορά"
+
+msgid "Restore error:"
+msgstr "Σφάλμα επαναφοράς:"
+
+msgid "Restore failed!"
+msgstr "Η επαναφορά απέτυχε!"
+
+msgid "Restore settings"
+msgstr "Επαναφορά ρυθμίσεων"
+
+msgid "resumes subtitles playback"
+msgstr "Συνεχίζει την αναπαραγωγή υποτίτλων"
+
+msgid "RIGHT: Next subtitle"
+msgstr "RIGHT: Επόμενος υπότιτλος"
+
+msgid "Romanian"
+msgstr "Ρουμανικά"
+
+msgid "Root"
+msgstr "Ρίζα"
+
+msgid "Royal"
+msgstr "Royal"
+
+msgid "Runtime:"
+msgstr "Διάρκεια:"
+
+msgid "Russian"
+msgstr "Ρωσικά"
+
+msgid "S"
+msgstr "Προτ."
+
+msgid "save"
+msgstr "Αποθήκευση"
+
+msgid "Save"
+msgstr "Αποθήκευση"
+
+msgid "Save as"
+msgstr "Αποθήκευση ως"
+
+msgid "save current delay for this channel"
+msgstr "Αποθήκευση τρέχουσας καθυστέρησης για αυτό το κανάλι"
+
+msgid "Save downloaded subtitles to history"
+msgstr "Αποθήκευση ληφθέντων υποτίτλων στο ιστορικό"
+
+msgid "Save subtitles as"
+msgstr "Αποθήκευση υποτίτλων ως"
+
+msgid "Save subtitles as (fallback)"
+msgstr "Αποθήκευση υποτίτλων ως (εναλλακτικά)"
+
+msgid "Save subtitles to"
+msgstr "Αποθήκευση υποτίτλων σε"
+
+msgid "Save to"
+msgstr "Αποθήκευση σε"
+
+msgid ""
+"Saved Sync Applied!\n"
+"Offset: %.1f s"
+msgstr ""
+"Ο αποθηκευμένος συγχρονισμός εφαρμόστηκε!\n"
+"Μετατόπιση: %.1f δευτ."
+
+msgid ""
+"Saved Sync Auto-Applied!\n"
+"Correction: %.1f s"
+msgstr ""
+"Ο αποθηκευμένος συγχρονισμός εφαρμόστηκε αυτόματα!\n"
+"Διόρθωση: %.1f s"
+
+msgid ""
+"Saved Sync Auto-Applied!\n"
+"Offset: %.1f s"
+msgstr ""
+"Ο αποθηκευμένος συγχρονισμός εφαρμόστηκε αυτόματα!\n"
+"Μετατόπιση: %.1f δευτ."
+
+msgid "Search"
+msgstr "Αναζήτηση"
+
+msgid "Search on TMDB"
+msgstr "Αναζήτηση στο TMDB"
+
+msgid "Search Path"
+msgstr "Διαδρομή αναζήτησης"
+
+msgid "Search settings"
+msgstr "Ρυθμίσεις αναζήτησης"
+
+msgid "Search subtitles"
+msgstr "Αναζήτηση υποτίτλων"
+
+msgid "Searches Left: %s / %s (today)"
+msgstr "Υπόλοιπο αναζητήσεων: %s / %s (σήμερα)"
+
+msgid "Season"
+msgstr "Σεζόν"
+
+msgid "seconds"
+msgstr "δευτερόλεπτα"
+
+msgid "Select"
+msgstr "Επιλογή"
+
+msgid "Select Current"
+msgstr "Επιλογή τρέχοντος"
+
+msgid "Select Directory"
+msgstr "Επιλογή καταλόγου"
+
+msgid "Select folder"
+msgstr "Επιλογή φακέλου"
+
+msgid "Select Load/Save download history directory"
+msgstr "Επιλογή φακέλου φόρτωσης/αποθήκευσης ιστορικού λήψεων"
+
+msgid "Select Settings Backup Path"
+msgstr "Επιλογή διαδρομής αντιγράφου ασφαλείας ρυθμίσεων"
+
+msgid "Select Settings TMDB data Path"
+msgstr "Επιλογή διαδρομής δεδομένων TMDB για τις ρυθμίσεις"
+
+msgid "Select Subtitles download path"
+msgstr "Επιλογή διαδρομής λήψης υποτίτλων"
+
+msgid "Select Subtitles temp path"
+msgstr "Επιλογή προσωρινής διαδρομής υποτίτλων"
+
+msgid "Select Sync Shift"
+msgstr "Επιλογή μετατόπισης συγχρονισμού"
+
+msgid "settings"
+msgstr "Ρυθμίσεις"
+
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+msgid "Settings backup completed successfully!"
+msgstr "Το αντίγραφο ασφαλείας ρυθμίσεων ολοκληρώθηκε με επιτυχία!"
+
+msgid "Settings Backup Path"
+msgstr "Διαδρομή αντιγράφου ασφαλείας ρυθμίσεων"
+
+msgid "Settings file not found"
+msgstr "Το αρχείο ρυθμίσεων δεν βρέθηκε"
+
+msgid "Settings reset to defaults"
+msgstr "Επαναφορά των ρυθμίσεων στις προεπιλογές"
+
+msgid ""
+"Settings restored successfully.\n"
+"Restarting GUI..."
+msgstr ""
+"Οι ρυθμίσεις αποκαταστάθηκαν με επιτυχία.\n"
+"Επανεκκίνηση του GUI..."
+
+msgid "Settings TMDB data Path"
+msgstr "Ρύθμιση διαδρομής δεδομένων TMDB"
+
+msgid "Shadow"
+msgstr "Σκιά"
+
+msgid "Shadow color"
+msgstr "Χρώμα σκιάς"
+
+msgid "Shadow size"
+msgstr "Μέγεθος σκιάς"
+
+msgid "Shadow type"
+msgstr "Τύπος σκιάς"
+
+msgid "Shadow X-offset"
+msgstr "Οριζόντια μετατόπιση σκιάς"
+
+msgid "Shadow Y-offset"
+msgstr "Κατακόρυφη μετατόπιση σκιάς"
+
+msgid "Shifted: %s%.1f s"
+msgstr "Μετατόπιση: %s%.1f δευτ."
+
+msgid "Show expert settings"
+msgstr "Εμφάνιση εξειδικευμένων ρυθμίσεων"
+
+msgid "show help"
+msgstr "Εμφάνιση βοήθειας"
+
+msgid "show subtitles menu"
+msgstr "Εμφάνιση μενού υποτίτλων"
+
+msgid "show/hide subtitles status"
+msgstr "Εμφάνιση/απόκρυψη κατάστασης υποτίτλων"
+
+msgid "silver"
+msgstr "Ασημί"
+
+msgid "skip previous subtitle by setting time in minutes"
+msgstr "Μετάβαση προηγούμενο υπότιτλο με ρύθμιση χρόνου σε λεπτά"
+
+msgid "skip subtitle to current event position"
+msgstr "Μετάβαση υποτίτλου στην τρέχουσα θέση συμβάντος"
+
+msgid "skip to next subtitle"
+msgstr "Μετάβαση στον επόμενο υπότιτλο"
+
+msgid "skip to next subtitle (minute jump)"
+msgstr "Μετάβαση στον επόμενο υπότιτλο (άλμα σε λεπτά)"
+
+msgid "skip to next subtitle by setting time in minutes"
+msgstr "Μετάβαση στον επόμενο υπότιτλο με ρύθμιση χρόνου σε λεπτά"
+
+msgid "skip to previous subtitle"
+msgstr "Μετάβαση στον προηγούμενο υπότιτλο"
+
+msgid "skip to previous subtitle (minute jump)"
+msgstr "Μετάβαση στον προηγούμενο υπότιτλο (άλμα σε λεπτά)"
+
+msgid "sky blue"
+msgstr "Γαλάζιο"
+
+msgid "Some subtitles providers are not working"
+msgstr "Ορισμένοι πάροχοι υποτίτλων δεν λειτουργούν"
+
+msgid "Sort subtitles list by"
+msgstr "Ταξινόμηση λίστας υποτίτλων κατά"
+
+msgid "Source title"
+msgstr "Τίτλος προέλευσης"
+
+msgid "Source title not provided"
+msgstr "Δεν παρέχεται τίτλος προέλευσης"
+
+msgid "Spanish"
+msgstr "Ισπανικά"
+
+msgid "speak current subtitle line"
+msgstr "Εκφώνηση της τρέχουσας γραμμής υποτίτλων"
+
+msgid "spring green"
+msgstr "Ανοιχτό πράσινο"
+
+msgid "Starting background tasks for details scraping and image download..."
+msgstr "Έναρξη εργασιών παρασκηνίου για συλλογή λεπτομερειών και λήψη εικόνων..."
+
+msgid "State"
+msgstr "Κατάστ."
+
+msgid "static"
+msgstr "Στατικό"
+
+msgid ""
+"SubDL V1 Connected Successfully!\n"
+"\n"
+msgstr ""
+"Το SubDL V1 συνδέθηκε με επιτυχία!\n"
+"\n"
+
+msgid ""
+"SubDL V2 Connected Successfully!\n"
+"\n"
+msgstr ""
+"Το SubDL V2 συνδέθηκε με επιτυχία!\n"
+"\n"
+
+msgid "Subdl V2 requires an API key"
+msgstr "Το SubDL V2 απαιτεί κλειδί API"
+
+msgid "Subdl.com requires an API key"
+msgstr "Το Subdl.com απαιτεί ένα κλειδί API"
+
+msgid "SubSource API key is valid and working"
+msgstr "Το κλειδί API SubSource είναι έγκυρο και λειτουργεί"
+
+msgid "SubSource_API_KEY requires an API key"
+msgstr "Το SubSource_API_KEY απαιτεί κλειδί API"
+
+msgid "SubsSupportPro Controls Help"
+msgstr "Βοήθεια κουμπιών χειρισμού SubsSupportPro"
+
+msgid "SubsSupportPro downloader"
+msgstr "SubsSupportPro downloader"
+
+msgid "SubsSupportPro DVB player"
+msgstr "SubsSupportPro DVB player"
+
+msgid "SubsSupportPro Log"
+msgstr "Καταγραφή SubsSupportPro"
+
+msgid "SubsSupportPro settings"
+msgstr "SubsSupportPro settings"
+
+msgid "Subtitle"
+msgstr "Ο υπότιτλος"
+
+msgid "Subtitle translation mode"
+msgstr "Λειτουργία μετάφρασης υποτίτλων"
+
+msgid "Subtitles Delay"
+msgstr "Καθυστέρηση υποτίτλων"
+
+msgid "Subtitles download path"
+msgstr "Διαδρομή λήψης υποτίτλων"
+
+msgid "subtitles found"
+msgstr "Υπότιτλοι που βρέθηκαν"
+
+msgid "Subtitles FPS"
+msgstr "FPS υποτίτλων"
+
+msgid "Subtitles late: Decrease Ratio. Subtitles rush: Increase Ratio"
+msgstr "Οι υπότιτλοι καθυστερούν: Μειώστε τον συντελεστή. Οι υπότιτλοι προπορεύονται: Αυξήστε τον συντελεστή."
+
+msgid "Subtitles Position"
+msgstr "Θέση υποτίτλων"
+
+msgid "Subtitles provider timeout"
+msgstr "Χρονικό όριο παροχής υποτίτλων"
+
+msgid "Subtitles search"
+msgstr "Αναζήτηση υποτίτλων"
+
+msgid "Subtitles search settings"
+msgstr "Ρυθμίσεις αναζήτησης υποτίτλων"
+
+msgid "Subtitles setting"
+msgstr "Ρύθμιση υποτίτλων"
+
+msgid "Subtitles settings"
+msgstr "Ρυθμίσεις υποτίτλων"
+
+msgid "Subtitles settings (embedded)"
+msgstr "Ρυθμίσεις υποτίτλων (ενσωματωμένοι)"
+
+msgid "Subtitles temp path"
+msgstr "Προσωρινή διαδρομή υπότιτλων"
+
+msgid "Subtitles Time"
+msgstr "Χρόνος υποτίτλων"
+
+msgid "Subtitles will be downloaded in"
+msgstr "Οι υπότιτλοι θα ληφθούν στο"
+
+msgid ""
+"Subtitles with this name already exist\n"
+"Do you want to overwrite them"
+msgstr ""
+"Υπότιτλοι με αυτό το όνομα υπάρχουν ήδη\n"
+"Θέλετε να τους αντικαταστήσετε"
+
+msgid "Successfully restored:"
+msgstr "Επαναφορά με επιτυχία:"
+
+msgid "Suggestions"
+msgstr "Προτάσεις"
+
+msgid "Suggestions provider"
+msgstr "Πάροχος προτάσεων"
+
+msgid "Sunset"
+msgstr "Sunset"
+
+msgid "Supported languages"
+msgstr "Υποστηριζόμενες γλώσσες"
+
+msgid "Swedish"
+msgstr "Σουηδικά"
+
+msgid "Switch List"
+msgstr "Εναλλαγή λιστών"
+
+msgid "Sync delay"
+msgstr "Καθυστέρηση συγχρονισμού"
+
+msgid ""
+"Sync Saved!\n"
+"Offset: %.1f s"
+msgstr ""
+"Ο συγχρονισμός αποθηκεύτηκε!\n"
+"Μετατόπιση: %.1f δευτ."
+
+msgid "Tamil"
+msgstr "Ταμίλ"
+
+msgid "Telugu"
+msgstr "Τελούγκου"
+
+msgid "Test"
+msgstr "Δοκιμή"
+
+msgid "Testing credentials..."
+msgstr "Έλεγχος διαπιστευτηρίων..."
+
+msgid "Testing credentials... Please wait."
+msgstr "Γίνεται έλεγχος διαπιστευτηρίων... Παρακαλώ περιμένετε."
+
+msgid "text"
+msgstr "Κείμενο"
+
+msgid "Text-to-Speech audio language"
+msgstr "Γλώσσα ήχου μετατροπής κειμένου σε ομιλία"
+
+msgid "Thai"
+msgstr "Ταϊλανδικά"
+
+msgid "Theme"
+msgstr "Θέμα"
+
+msgid ""
+"Theme has been changed.\n"
+"\n"
+"Apply changes now?"
+msgstr ""
+"Το θέμα άλλαξε.\n"
+"\n"
+"Να γίνει εφαρμογή των αλλαγών τώρα;"
+
+msgid ""
+"Theme saved.\n"
+"\n"
+"Please close and reopen SubsSupportPro to apply the selected theme."
+msgstr ""
+"Το θέμα αποθηκεύτηκε.\n"
+"\n"
+"Παρακαλώ κλείστε και ανοίξτε ξανά το SubsSupportPro για να εφαρμοστεί το επιλεγμένο θέμα."
+
+msgid "There was an error while removing subtitle, please check log"
+msgstr "Παρουσιάστηκε σφάλμα κατά την αφαίρεση του υπότιτλου, παρακαλώ ελέγξτε το αρχείο καταγραφής"
+
+msgid "Time"
+msgstr "Χρόνος"
+
+msgid "Title"
+msgstr "Τίτλος"
+
+msgid "top"
+msgstr "Επάνω"
+
+msgid "Translate from"
+msgstr "Μετάφραση από"
+
+msgid "Translate to"
+msgstr "Μετάφραση σε"
+
+msgid "Translation cache size"
+msgstr "Μέγεθος προσωρινής μνήμης μετάφρασης"
+
+msgid "Translations left:"
+msgstr "Απομένουν μεταφράσεις:"
+
+msgid "Translations left: %s"
+msgstr "Υπόλοιπο μεταφράσεων: %s"
+
+msgid "transparent"
+msgstr "Διαφανής"
+
+msgid "Try to correct FPS drift with FPS ratio"
+msgstr "Προσπάθεια διόρθωσης απόκλισης FPS με χρήση συντελεστή FPS"
+
+msgid "Try update(simplify) search expression and try again.."
+msgstr "Προσπαθήστε να ενημερώσετε (απλοποιήσετε) την έκφραση αναζήτησης και δοκιμάστε ξανά."
+
+msgid "Turkish"
+msgstr "Τουρκικά"
+
+msgid "Turn off subtitles"
+msgstr "Απενεργοποίηση υποτίτλων"
+
+msgid "TV show"
+msgstr "Τηλεοπτική σειρά"
+
+msgid "Type"
+msgstr "Τύπος"
+
+msgid "Type text of picture"
+msgstr "Πληκτρολογήστε το κείμενο της εικόνας"
+
+msgid "Ukrainian"
+msgstr "Ουκρανικά"
+
+msgid "unknown"
+msgstr "Άγνωστο"
+
+msgid "unpack error: cannot get subname"
+msgstr "Σφάλμα αποσυσκευασίας: Δεν είναι δυνατή η λήψη δευτερεύοντος ονόματος"
+
+msgid "unpack error: cannot open archive"
+msgstr "Σφάλμα αποσυσκευασίας: Δεν είναι δυνατό το άνοιγμα του αρχείου"
+
+msgid "UP/DOWN: Restart current subtitle"
+msgstr "UP/DOWN: Επανεκκίνηση τρέχοντος υποτίτλου"
+
+msgid "Update"
+msgstr "Ενημέρωση"
+
+msgid "Update available"
+msgstr "Διαθέσιμη ενημέρωση"
+
+msgid "Update check failed"
+msgstr "Αποτυχία ελέγχου ενημέρωσης"
+
+msgid ""
+"Update search parameters if not correct\n"
+" and press green button for search"
+msgstr ""
+"Ενημερώστε τις παραμέτρους αναζήτησης εάν δεν είναι σωστές\n"
+"και πατήστε το πράσινο κουμπί για αναζήτηση"
+
+msgid "Update Search params"
+msgstr "Ενημέρωση παραμέτρων αναζήτησης"
+
+msgid "Urdu"
+msgstr "Ουρντού"
+
+msgid "Use File path"
+msgstr "Χρήση διαδρομής αρχείου"
+
+msgid "User"
+msgstr "Χρήστης"
+
+msgid "User defined"
+msgstr "Καθορισμένο από τον χρήστη"
+
+msgid "User ID:"
+msgstr "ID χρήστη:"
+
+msgid "User ID: %s"
+msgstr "ID χρήστη: %s"
+
+msgid "Username and password are required"
+msgstr "Απαιτείται όνομα χρήστη και κωδικός πρόσβασης"
+
+msgid "Video filename"
+msgstr "Όνομα αρχείου βίντεο"
+
+msgid "Vietnamese"
+msgstr "Βιετναμικά"
+
+msgid "VIP:"
+msgstr "VIP:"
+
+msgid "VIP: %s"
+msgstr "VIP: %s"
+
+msgid "watch DVB broadcast with subtitles"
+msgstr "Παρακολούθηση μετάδοσης DVB με υπότιτλους"
+
+msgid "WebUI Port"
+msgstr "Θύρα WebUI"
+
+msgid "WebUI Port (Restart GUI required)"
+msgstr "Θύρα WebUI (απαιτείται επανεκκίνηση του GUI)"
+
+msgid "white"
+msgstr "Λευκό"
+
+msgid "will be removed from file system"
+msgstr "θα αφαιρεθεί από το σύστημα αρχείων"
+
+msgid "will be removed from list"
+msgstr "θα αφαιρεθεί από τη λίστα"
+
+msgid "Wyzie API key is ACTIVE and functional!\n"
+msgstr "Το κλειδί API του Wyzie είναι ΕΝΕΡΓΟ και λειτουργεί κανονικά!\n"
+
+msgid "Wyzie API key is required"
+msgstr "Απαιτείται κλειδί API του Wyzie"
+
+msgid "Wyzie requires an API key"
+msgstr "Το Wyzie απαιτεί κλειδί API"
+
+msgid "Year"
+msgstr "Έτος"
+
+msgid "yellow"
+msgstr "Κίτρινο"
+
+msgid "Yellow: %s"
+msgstr "Κίτρινο: %s"
+
+msgid "YELLOW: Sync subtitle to current event"
+msgstr "YELLOW: Συγχρονισμός υποτίτλων με το τρέχον συμβάν"
+
+msgid "yes"
+msgstr "Ναι"
+
+msgid "Yes"
+msgstr "Ναι"
+
+msgid "Add subtitle's language to filename"
+msgstr "Προσθήκη γλώσσας υποτίτλων στο όνομα αρχείου"
+
+msgid "Central and Eastern Europe"
+msgstr "Κεντρικής και Ανατολικής Ευρώπης"
+
+msgid "Western Europe"
+msgstr "Δυτικής Ευρώπης"
+
+msgid "Russia"
+msgstr "Ρωσικά"
+
+msgid "Hebrew"
+msgstr "Εβραϊκά"
