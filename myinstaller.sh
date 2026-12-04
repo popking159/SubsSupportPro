@@ -74,12 +74,12 @@ else
     echo "[!] Unsupported package manager (no apt-get or opkg found)."
 fi
 
-# 2. Download main.tar.gz
+# 2. Download main.tar.gz with progress bar
 cd /tmp || exit 1
 rm -rf /tmp/main.tar.gz /tmp/main /tmp/usr /tmp/SubsSupportPro* >/dev/null 2>&1
 
 echo "[*] Downloading $PLUGIN_NAME archive..."
-wget --no-check-certificate -qO /tmp/main.tar.gz "$TAR_URL"
+wget --no-check-certificate --progress=bar:force:nospace -O /tmp/main.tar.gz "$TAR_URL"
 
 if [ ! -s /tmp/main.tar.gz ]; then
     echo "[!] Failed to download $TAR_URL"
