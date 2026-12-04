@@ -1,0 +1,3 @@
+Example update information:
+- Added support for WQHD and 4K skins.
+- Many skin fixes
