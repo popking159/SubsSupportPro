@@ -1,5 +1,5 @@
 {
-    "version": "2.1",
-    "changelog": "- new version.\n- fix Albanian , Croatian and Serbian languages. \n- fix dreamos crash on checking online update. \n- fix deb file.",
+    "version": "2.2",
+    "changelog": "- Embedded SRT Editor as the 4th SubsSupportPro plugin with matching chrome icon and SubsSupportPro-themed UI.\n- Added General settings toggle to enable/disable online update checks.\n- Added Albanian, Croatian, and Serbian subtitle language & flag support across all providers.\n- Fixed Ytssubs, Wyzie, and Subf2m downloads (IPv4 fallback on Errno 101 & direct /download link).\n- Fixed Arabic subtitle font switching during playback and empty locale fallback.\n- Fixed DreamOS update prompt crash and Merlin4 .deb dependency handling.",
     "script_url": "https://raw.githubusercontent.com/popking159/SubsSupportPro/main/myinstaller.sh"
 }

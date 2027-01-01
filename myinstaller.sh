@@ -2,7 +2,7 @@
 
 PLUGIN_NAME="SubsSupportPro"
 PLUGIN_PATH="/usr/lib/enigma2/python/Plugins/Extensions/SubsSupportPro"
-TAR_URL="https://github.com/popking159/SubsSupportPro/raw/refs/heads/main/main.tar.gz"
+TAR_URL="https://github.com/popking159/SubsSupportPro/releases/latest/download/main.tar.gz"
 
 GREEN="\033[32m"
 NC="\033[0m"
@@ -74,11 +74,11 @@ else
     echo "[!] Unsupported package manager (no apt-get or opkg found)."
 fi
 
-# 2. Download main.tar.gz with progress bar
+# 2. Download main.tar.gz from the latest GitHub release
 cd /tmp || exit 1
 rm -rf /tmp/main.tar.gz /tmp/main /tmp/usr /tmp/SubsSupportPro* >/dev/null 2>&1
 
-echo "[*] Downloading $PLUGIN_NAME archive..."
+echo "[*] Downloading $PLUGIN_NAME (latest release)..."
 wget --no-check-certificate --progress=bar:force:nospace -O /tmp/main.tar.gz "$TAR_URL"
 
 if [ ! -s /tmp/main.tar.gz ]; then

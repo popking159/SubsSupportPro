@@ -1,0 +1,181 @@
+name: Build & Release SubsSupportPro Packages
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "src/**"
+      - "update.json"
+      - "myinstaller.sh"
+      - ".github/workflows/release.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    name: Build IPK, DEB & Release Archive
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Read Plugin Version & Changelog
+        id: meta
+        run: |
+          VERSION=$(grep -E '^PLUGIN_VERSION\s*=' src/version.py | sed -E 's/.*["'\'']([^"'\'']+)["'\''].*/\1/')
+          if [ -z "$VERSION" ]; then
+            echo "Could not determine PLUGIN_VERSION from src/version.py"
+            exit 1
+          fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "tag=v$VERSION" >> "$GITHUB_OUTPUT"
+          echo "Detected SubsSupportPro version: $VERSION"
+
+      - name: Build main.tar.gz, .ipk (OpenSource), and .deb (DreamOS)
+        run: |
+          set -e
+          PACKAGE_NAME="enigma2-plugin-extensions-subssupportpro"
+          VERSION="${{ steps.meta.outputs.version }}"
+          MAINTAINER="MNASR"
+          HOMEPAGE="https://github.com/popking159/SubsSupportPro"
+          DESCRIPTION="SubsSupportPro Enigma2 Subtitle Suite (Downloader, DVB Player, Settings & SRT Editor)"
+          DEST_PLUGIN_PATH="usr/lib/enigma2/python/Plugins/Extensions/SubsSupportPro"
+
+          DEPENDS_OPKG="python-codecs | python3-codecs, python-compression | python3-compression, python-core | python3-core, python-difflib | python3-difflib, python-json | python3-json, python-requests | python3-requests, python-six | python3-six, python-twisted-web | python3-twisted-web, python-xmlrpc | python3-xmlrpc, python-beautifulsoup4 | python3-beautifulsoup4, unrar, ffmpeg"
+          DEPENDS_DPKG="python-codecs, python-compression, python-core, python-difflib, python-json, python-requests, python-six, python-twisted-web | python-twisted, python-xmlrpc, python-beautifulsoup4"
+
+          WORKSPACE_DIR="$RUNNER_TEMP/pkg_workspace"
+          OUTPUT_DIR="$RUNNER_TEMP/release_assets"
+          mkdir -p "$OUTPUT_DIR"
+
+          # 1. Build clean main.tar.gz for myinstaller.sh
+          TAR_STAGE="$WORKSPACE_DIR/tar_stage"
+          mkdir -p "$TAR_STAGE/$DEST_PLUGIN_PATH"
+          cp -r src/* "$TAR_STAGE/$DEST_PLUGIN_PATH/"
+          find "$TAR_STAGE/$DEST_PLUGIN_PATH" -name "*.py[co]" -delete
+          find "$TAR_STAGE/$DEST_PLUGIN_PATH" -name "__pycache__" -type d -exec rm -rf {} +
+          find "$TAR_STAGE/$DEST_PLUGIN_PATH" -name ".git*" -delete
+          tar -C "$TAR_STAGE" --owner=0 --group=0 -czf "$OUTPUT_DIR/main.tar.gz" usr
+
+          # 2. Build .ipk (OpenSource) and .deb (DreamOS / Merlin)
+          for TARGET in opensource dreamos; do
+            PKG_DIR="$WORKSPACE_DIR/$TARGET/pkg"
+            mkdir -p "$PKG_DIR/CONTROL" "$PKG_DIR/DATA/$DEST_PLUGIN_PATH"
+            cp -r "$TAR_STAGE/$DEST_PLUGIN_PATH/"* "$PKG_DIR/DATA/$DEST_PLUGIN_PATH/"
+
+            cat << 'EOF' > "$PKG_DIR/CONTROL/postinst"
+          #!/bin/sh
+          find /usr/lib/enigma2/python/Plugins/Extensions/SubsSupportPro -name "*.py[co]" -delete > /dev/null 2>&1
+          find /usr/lib/enigma2/python/Plugins/Extensions/SubsSupportPro -name "__pycache__" -type d -exec rm -rf {} + > /dev/null 2>&1
+          echo "[SubsSupportPro] Installation complete. Restarting Enigma2 UI..."
+          ( sleep 2; if command -v systemctl >/dev/null 2>&1; then systemctl restart enigma2; else killall -9 enigma2 >/dev/null 2>&1; fi ) &
+          exit 0
+          EOF
+
+            cat << 'EOF' > "$PKG_DIR/CONTROL/postrm"
+          #!/bin/sh
+          if [ "$1" = "remove" ] || [ "$1" = "purge" ]; then
+              rm -rf /usr/lib/enigma2/python/Plugins/Extensions/SubsSupportPro > /dev/null 2>&1
+          fi
+          exit 0
+          EOF
+            chmod 755 "$PKG_DIR/CONTROL/postinst" "$PKG_DIR/CONTROL/postrm"
+
+            if [ "$TARGET" = "opensource" ]; then
+              PKG_DEPENDS="$DEPENDS_OPKG"
+              RECOMMENDS_LINE=""
+              DATA_EXT="tar.gz"
+              DATA_TAR_OPTS="-czf"
+              FINAL_EXT="ipk"
+            else
+              PKG_DEPENDS="$DEPENDS_DPKG"
+              RECOMMENDS_LINE="Recommends: ffmpeg"
+              DATA_EXT="tar.xz"
+              DATA_TAR_OPTS="-cJf"
+              FINAL_EXT="deb"
+            fi
+
+            cat << EOF > "$PKG_DIR/CONTROL/control"
+          Package: $PACKAGE_NAME
+          Version: $VERSION
+          Section: extra
+          Priority: optional
+          Maintainer: $MAINTAINER
+          Architecture: all
+          Description: $DESCRIPTION
+          Homepage: $HOMEPAGE
+          License: GPL-2.0
+          Depends: $PKG_DEPENDS
+          EOF
+            [ -n "$RECOMMENDS_LINE" ] && echo "$RECOMMENDS_LINE" >> "$PKG_DIR/CONTROL/control"
+            chmod 644 "$PKG_DIR/CONTROL/control"
+
+            echo "2.0" > "$PKG_DIR/debian-binary"
+            chmod 644 "$PKG_DIR/debian-binary"
+
+            (cd "$PKG_DIR/CONTROL" && tar --owner=0 --group=0 -czf "../control.tar.gz" .)
+            (cd "$PKG_DIR/DATA" && tar --owner=0 --group=0 $DATA_TAR_OPTS "../data.$DATA_EXT" .)
+            FILE_NAME="${PACKAGE_NAME}_${VERSION}_all.${FINAL_EXT}"
+            (cd "$PKG_DIR" && ar -cr "$OUTPUT_DIR/$FILE_NAME" debian-binary control.tar.gz "data.$DATA_EXT")
+            echo "Built $FILE_NAME"
+          done
+
+          ls -lh "$OUTPUT_DIR"
+
+      - name: Generate Release Notes
+        id: notes
+        run: |
+          VERSION="${{ steps.meta.outputs.version }}"
+          CHANGELOG=$(python3 -c 'import json; print(json.load(open("update.json"))["changelog"])')
+          cat << EOF > "$RUNNER_TEMP/release_notes.md"
+          # SubsSupportPro v${VERSION}
+
+          Complete Enigma2 Subtitle Suite for **OpenSource** (OpenATV, OpenPLi, OpenViX, OpenBH, Egami, Pure2 — Python 2 & 3) and **DreamOS / Merlin4** images (HD / FHD / 2K / 4K).
+
+          ## What's New in v${VERSION}
+          ${CHANGELOG}
+
+          ## Included Components
+          - **SubsSupportPro Settings** — General, External, Embedded, Search, DVB Player, Backup & Restore
+          - **SubsSupportPro Downloader** — Multi-provider subtitle search with TMDB posters & translation
+          - **SubsSupportPro DVB Player** — Live broadcast external subtitle playback, sync & live styling
+          - **SubsSupportPro SRT Editor** — Interactive line-by-line SRT editor, Arabic cleaner, FPS & time sync
+
+          ## Quick Installation (Recommended)
+          Run via Telnet/SSH on any OpenSource or DreamOS/Merlin image (downloads from the latest release and installs dependencies automatically):
+          \`\`\`sh
+          wget -qO - --no-check-certificate https://raw.githubusercontent.com/popking159/SubsSupportPro/main/myinstaller.sh | sh
+          \`\`\`
+
+          ## Manual Package Installation
+          - **OpenSource (.ipk):**
+            \`\`\`sh
+            opkg update && opkg install --force-overwrite /tmp/enigma2-plugin-extensions-subssupportpro_${VERSION}_all.ipk
+            \`\`\`
+          - **DreamOS / Merlin4 (.deb):**
+            \`\`\`sh
+            apt-get update && dpkg -i --force-overwrite /tmp/enigma2-plugin-extensions-subssupportpro_${VERSION}_all.deb || apt-get -f install -y
+            \`\`\`
+          EOF
+
+      - name: Create or Update GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${{ steps.meta.outputs.tag }}"
+          VERSION="${{ steps.meta.outputs.version }}"
+          ASSETS_DIR="$RUNNER_TEMP/release_assets"
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$ASSETS_DIR"/* --clobber
+            gh release edit "$TAG" --title "SubsSupportPro v${VERSION}" --notes-file "$RUNNER_TEMP/release_notes.md"
+          else
+            gh release create "$TAG" "$ASSETS_DIR"/* \
+              --title "SubsSupportPro v${VERSION}" \
+              --notes-file "$RUNNER_TEMP/release_notes.md" \
+              --latest
+          fi
