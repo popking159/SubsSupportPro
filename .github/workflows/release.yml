@@ -134,19 +134,19 @@ jobs:
           cat << EOF > "$RUNNER_TEMP/release_notes.md"
           # SubsSupportPro v${VERSION}
 
-          Complete Enigma2 Subtitle Suite for **OpenSource** (OpenATV, OpenPLi, OpenViX, OpenBH, Egami, Pure2 — Python 2 & 3) and **DreamOS / Merlin4** images (HD / FHD / 2K / 4K).
+          **SubsSupportPro** is a complete Enigma2 subtitle suite for **OpenSource** images (OpenATV, OpenPLi, OpenViX, OpenBH, Egami, Pure2 — Python 2 & Python 3) and **DreamOS / Merlin4** images across **HD (720p)**, **FHD (1080p)**, **2K/WQHD (1440p)**, and **4K/UHD (2160p)** skins.
 
           ## What's New in v${VERSION}
           ${CHANGELOG}
 
-          ## Included Components
-          - **SubsSupportPro Settings** — General, External, Embedded, Search, DVB Player, Backup & Restore
-          - **SubsSupportPro Downloader** — Multi-provider subtitle search with TMDB posters & translation
-          - **SubsSupportPro DVB Player** — Live broadcast external subtitle playback, sync & live styling
-          - **SubsSupportPro SRT Editor** — Interactive line-by-line SRT editor, Arabic cleaner, FPS & time sync
+          ## Included 4-in-1 Plugin Suite
+          - **SubsSupportPro Settings** — General, External, Embedded, Search, and DVB Player settings, 7 built-in color themes, Settings Backup/Restore, and Online Update Check toggle.
+          - **SubsSupportPro Downloader** — Multi-provider subtitle search (`OpenSubtitles2`, `Subdl`, `Subdl2`, `Subscene`, `Subf2m`, `Subsource`, `Ytssubs`, `Wyzie`, `Moviesubtitles`, `Justsubtitles`, `Subtitlesmora`, `Novalermora`, `LocalDrive`) with 1st/2nd/3rd language preferences (including Arabic, Albanian, Croatian, Serbian, etc.), TMDB posters, and WebUI.
+          - **SubsSupportPro DVB Player** — Live broadcast external subtitle playback with time sync, FPS conversion, channel delay memory, live styling, and Arabic font switching.
+          - **SubsSupportPro SRT Editor** — Embedded interactive line-by-line SRT editor & batch cleaner with `.bak` auto-backup/restore, Arabic BiDi/symbol cleanup, HTML/ASS/HI/ad removal, overlap fixing, time shift, and FPS conversion.
 
           ## Quick Installation (Recommended)
-          Run via Telnet/SSH on any OpenSource or DreamOS/Merlin image (downloads from the latest release and installs dependencies automatically):
+          Installs required dependencies automatically and fetches the latest release archive (`main.tar.gz`) on both OpenSource and DreamOS/Merlin4:
           \`\`\`sh
           wget -qO - --no-check-certificate https://raw.githubusercontent.com/popking159/SubsSupportPro/main/myinstaller.sh | sh
           \`\`\`
@@ -160,6 +160,11 @@ jobs:
             \`\`\`sh
             apt-get update && dpkg -i --force-overwrite /tmp/enigma2-plugin-extensions-subssupportpro_${VERSION}_all.deb || apt-get -f install -y
             \`\`\`
+
+          ## Release Assets
+          - \`enigma2-plugin-extensions-subssupportpro_${VERSION}_all.ipk\` — OpenSource Enigma2 (Python 2 & 3)
+          - \`enigma2-plugin-extensions-subssupportpro_${VERSION}_all.deb\` — DreamOS / Merlin4 (Python 2)
+          - \`main.tar.gz\` — Direct archive used by \`myinstaller.sh\`
           EOF
 
       - name: Create or Update GitHub Release
